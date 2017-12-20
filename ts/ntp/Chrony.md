@@ -1,3 +1,5 @@
+@solvaholic's Chrony troubleshooting notes.
+
 # Chrony not using sources
 
 `chronyc sources` says it has the configured sources, but doesn't reach them:
