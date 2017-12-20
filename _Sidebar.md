@@ -1,3 +1,3 @@
-[[Home|Home]]
+### [[Home|Home]]
 
-[[Troubleshooting|troubleshooting]]
+### [[Troubleshooting|troubleshooting]]
