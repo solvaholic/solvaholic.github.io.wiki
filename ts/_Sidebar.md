@@ -1,3 +1,5 @@
 ### [[Home]]
 
-### NTP : [[Chrony]]
+### [[Troubleshooting]]
+
+NTP : [[Chrony]]<br />
