@@ -1,3 +1,5 @@
-### [[Home|Home]]
+### [[Home]]
 
-### [[Troubleshooting|troubleshooting]]
+### [[Troubleshooting]]
+
+### [[Up and Running]]
