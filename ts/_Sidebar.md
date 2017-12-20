@@ -1,3 +1,3 @@
-### [[Home|Home]]
+### [[Home]]
 
-### [[NTP|NTP]] : [[Chrony|Chrony]]
+### NTP : [[Chrony]]
