@@ -1,7 +1,7 @@
 [[Home]]
 
-#### [[System Admin]]
+### [[System Admin]]
 
-#### [[Troubleshooting]]
+### [[Troubleshooting]]
 
-#### [[Up and Running]]
+### [[Up and Running]]
