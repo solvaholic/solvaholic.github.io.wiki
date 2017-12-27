@@ -1,1 +1,1 @@
-[[Home]] > [[System Administration]]
+[[Home]] > [[System Admin]]
