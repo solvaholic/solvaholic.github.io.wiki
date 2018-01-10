@@ -1,5 +1,7 @@
 [[Home]]
 
+### [[Ideas]]
+
 ### [[System Admin]]
 
 ### [[Troubleshooting]]
