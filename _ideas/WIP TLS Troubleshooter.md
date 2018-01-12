@@ -12,6 +12,7 @@ Anybody who knows they're using a computer but did not create TLS.
 
 # What solutions exist?
 
+- I think I saw a browser with a cert inspector or so.
 - How do OpenSSL and LibreSSL say to troubleshoot TLS?
 - Does httpie handle problems differently from curl?
 - What tools does curl have for troubleshooting TLS?
