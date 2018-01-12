@@ -2,7 +2,7 @@
 
 I'm not good at troubleshooting TLS. I look for good examples to follow, and I have trouble finding them.
 
-TLS is seriously important. But when it can't work, the browser user gets a page of boring text with a shiny link at the end that says, "Hi, friend! Click me to get past this unexpected boring interruption!" And the `curl` user gets a numeric error that probably describes either a cause or an effect of TLS failing.
+TLS is seriously important. But when it can't work, the browser user gets a page of boring text with a shiny link at the end that says, "Hi, friend! Click me to pretend this isn't a problem!" And the `curl` user gets to research a numeric response that probably describes either a cause or an effect of TLS failing.
 
 When TLS fails, it is difficult to find out a) why it failed and b) what to do to fix it.
 
@@ -16,7 +16,7 @@ Anybody who knows they're using a computer but did not create TLS.
 - Does httpie handle problems differently from curl?
 - What tools does curl have for troubleshooting TLS?
 - What's that Web site with the suite o' tools on it?
-- Is that :point_up: project on GitHub?
+- Is that project :point_up: on GitHub?
 - What's the HPBN book offer for troubleshooting TLS?
 
 # What will we do about it?

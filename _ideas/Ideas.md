@@ -1,6 +1,6 @@
 @solvaholic's ideas.
 
-Look over there for a links to ideas :point_right:
+Look over there for links to ideas :point_right:
 
 # Templates
 
