@@ -1,6 +1,10 @@
 [[Home]] > [[Up and Running]]
 
+#### [[WIP - 3D Printing]]<br />
+
 #### [[WIP - Keybase Build]]<br />
+
+#### [[WIP - USB SDR on Linux]]<br />
 
 #### [[LEDE Project Wifi Repeater]]<br />
 
