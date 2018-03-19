@@ -34,3 +34,14 @@ We'll know how to use the integrated OOB management platform to do things for ou
 ## What are the risks in this solution?
 
 As more people learn how to make use of their computers' integrated OOB management platforms, it becomes easier for attackers to abuse those platforms.
+
+# Notes
+
+## References
+
+- https://itsfoss.com/fact-intel-minix-case/
+- https://schd.ws/hosted_files/osseu17/84/Replace%20UEFI%20with%20Linux.pdf
+- https://nvd.nist.gov/vuln/detail/CVE-2017-5689
+- https://www.troopers.de/downloads/troopers17/TR17_ME11_Static.pdf
+- https://www.intel.com/content/www/us/en/architecture-and-technology/intel-amt-vulnerability-announcement.html
+- https://www.theregister.co.uk/2017/05/01/intel_amt_me_vulnerability/
