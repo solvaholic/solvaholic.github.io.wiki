@@ -152,13 +152,28 @@ modules:
   - name: netflow
     var.input.udp.port: 2055
 ```
-
+If you are debugging the install and haven't turned SSL on yet, the 7.x version of ELK expects to have it running. So you will need to add a couple more lines to the `/etc/logstash/logstash.yml` file. Just make sure you remove the lines after your debugging is complete so that you can turn on SSL. 
+```
+modules:
+  -name: netflow
+   var.input.udp.port: 2055
+   var.kibana.ssl.enabled: false
+   var.elasticsearch.ssl.enabled: false
+```
 ### Restart services
 
     sudo systemctl restart elasticsearch kibana logstash
     sudo systemctl status elasticsearch kibana logstash
     
 It may take a few moments for everything to start up. Be patient.
+
+If you don't see an open udp port on 2055 then the service didn't really start. Go hunting in the logs (/var/log/syslog) to see why. Often the problem is that you first started the logstash service as root, which then created a bunch of permissions set to root. And then you tried to start logstash as a service with systemctl which runs the logstash service under the user logstash who doesn't have root permissions. If you have this problem, you'll see logstash failing to start and complaining that it can't write to: /var/lib/logstash or /var/log/logstash or a log file named logstash-slowlog-plain.log and the lock file. Fix the permissions on those directories and files with
+```
+sudo chown logstash:logstash /var/lib/logstash
+sudo chown logstash:logstash /var/lib/logstash/.lock
+sudo chown logstash:logstash /var/log/logstash
+sudo chown logstash:logstash /var/log/logstash/logstash-slowlog-plain.log
+```
 
 ## pfSense configuration
 
